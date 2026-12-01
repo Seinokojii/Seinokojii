@@ -47,7 +47,7 @@ and one retrieval product that grows from search to an agent to a deployed servi
 
 <br>
 
-<img src="./assets/activity.c8a4c8fc.svg" width="100%" alt="Contribution activity over the last year">
+<img src="./assets/activity.b4d3204b.svg" width="100%" alt="Contribution activity over the last year">
 
 <br>
 
